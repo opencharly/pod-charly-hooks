@@ -1035,12 +1035,12 @@ marketplace:
                 profiles: [user]
             tools:
                 category: images
-                description: "CLI utilities and the charly binary deploy artifacts — ripgrep, himalaya, whisper, nano-pdf, summarize, ordercli, gogcli, sherpa-onnx, plus the `charly` binary deployment skill."
+                description: "CLI utilities and the charly binary deploy artifacts — ripgrep, whisper, nano-pdf, summarize, sherpa-onnx, plus the `charly` binary deployment skill."
                 keywords: [charly, cli, tools, utilities]
                 profiles: [user]
             coder:
                 category: images
-                description: "Self-contained skills + MCP wiring for charly coder/dev images (arch-coder, debian-coder, fedora-coder, ubuntu-coder, charly-arch). Ships the charly MCP server (port 18765). Bundles language runtimes (golang, rust, nodejs)."
+                description: "Self-contained skills + MCP wiring for charly coder/dev images (charly-arch). Ships the charly MCP server (port 18765). Bundles language runtimes (golang, rust, nodejs)."
                 keywords: [charly, coder, claude-code, codex, mcp]
                 profiles: [container]
                 mcp_servers:
@@ -1066,11 +1066,6 @@ marketplace:
                 description: "Self-contained skills for the crabbox image family: the Crabbox CLI (layer-crabbox), the local Node/PostgreSQL coordinator (pod-crabbox-coordinator) and the `crabbox:` check verb (plugin-crabbox) — the fully-local remote-execution control plane."
                 keywords: [charly, crabbox, cli, coordinator, remote, execution]
                 profiles: [user]
-            punktfunk:
-                category: images
-                description: "Self-contained skills for the punktfunk streaming-host image family (CachyOS base): the punktfunk/1 QUIC host daemon, its browser console and its plugin runner, installed from unom's signed pacman repo with a headless Sway compositor for the host to drive."
-                keywords: [charly, punktfunk, streaming, moonlight, sway]
-                profiles: [container]
             versa:
                 category: images
                 description: "Self-contained skills + MCP wiring for the versa image — a marimo notebook environment (marimo + Airflow + OSM/GTFS analytics + martin vector tiles + five PMTiles generation pipelines: tippecanoe / gpq-tiles / DuckDB ST_AsMVT / DuckDB → freestiler / Shortbread-via-Tilemaker, plus PMTiles Viewer SPA on port 28001 + VersaTiles Frontend on port 28002 + versatiles serve as second tile server on port 28090). Ships marimo (port 22718) and airflow (port 29999) MCP servers."
@@ -1107,7 +1102,7 @@ marketplace:
                 profiles: [container]
             hermes:
                 category: images
-                description: "Self-contained skills for the hermes agent image (hermes + hermes-playwright variants). Can use an externally provided jupyter MCP server for notebook manipulation."
+                description: "Self-contained skills for the hermes agent candy and its hermes-playwright image. Can use an externally provided jupyter MCP server for notebook manipulation."
                 keywords: [charly, hermes, agent, playwright]
                 profiles: [container]
             filebrowser:
