@@ -18,17 +18,15 @@ Canonical files:
 
 ## Load these skills first (R0)
 
-- `/charly-internals:agents` — the owning procedure: the hooks doctrine and the
-  current hook inventory. Load before editing, building, deploying, or
+- `/charly-internals:harness` — the owning skill: the hooks doctrine and which
+  harness binds which hook. Load before editing, building, deploying, or
   troubleshooting this candy.
 - `/charly-internals:git-workflow` — before any git/PR action.
 - `/charly-image:layer` — the candy authoring reference (`charly.yml` schema,
   `plan:` step verbs, service declarations) when editing an entity.
 
-The candy carries no `skill:` entity of its own; the owning procedure is
-`/charly-internals:agents`. The gap is routed to the named skill-authoring batch
-[opencharly/opencharly#291](https://github.com/opencharly/opencharly/issues/291);
-when that lands, add the owning skill here.
+The candy carries no `skill:` entity of its own; the owning skill is
+`/charly-internals:harness`.
 
 ## Build / validate / test
 

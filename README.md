@@ -53,8 +53,8 @@ here and regenerated downstream.
 
 ## Related
 
-- Owning procedure: `/charly-internals:agents` — the hooks doctrine and the
-  current hook inventory.
+- Owning skill: `/charly-internals:harness` — the hooks doctrine and which
+  harness binds which hook.
 - `/charly-internals:git-workflow` — the landing discipline the push gate
   backstops.
 - [`opencharly/charly`](https://github.com/opencharly/charly) — the charly CLI and image builder

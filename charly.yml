@@ -376,7 +376,7 @@ pre-push-gate:
             #   FORCE-PUSH a later amend would need to deliver, forbidden on every branch
             #   (a pushed branch advances only by adding commits).
             # Shares git-command parsing with pre-commit-gate via gitcmd.py; obfuscation is
-            # out of scope by construction (see gitcmd.py / /charly-internals:agents).
+            # out of scope by construction (see gitcmd.py / /charly-internals:harness).
             #
             # Fast path: only a git-push-mentioning command reaches the analyzer.
             
