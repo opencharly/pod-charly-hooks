@@ -26,7 +26,7 @@ boundaries:
 - `pre-push-gate.sh` blocks a force-push (`--force` / `--force-with-lease` /
   `-f` / a leading `+` refspec), a hook bypass, and a direct push to `main`.
 
-Attribution, change class, CHANGELOG coverage, architecture, and all R0–R10
+Attribution, change class, architecture, and all R0–R10
 proof are judged once by the fresh `charly/pr-validator` at merge — deliberately
 absent from these hooks so two policy implementations cannot drift.
 
@@ -47,8 +47,7 @@ here and regenerated downstream.
 
 - `charly.yml` — the `charly-hooks` candy entity plus the four `hook:` entities
   and the `marketplace:` entity.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
-- `CHANGELOG/` — per-CalVer history.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
