@@ -896,7 +896,7 @@ marketplace:
     marketplace:
         name: charly-plugins
         description: |-
-            Claude Code, Codex, and pi plugins for OpenCharly — The Agentic DevOps Factory for you and your agents: runtime commands, schema authoring, contributor internals, and deployable image families.
+            Claude Code, Codex, and pi plugins for OpenCharly — The Agentic DevOps Factory for you and your hive: runtime commands, schema authoring, contributor internals, and deployable image families.
         families:
             core:
                 category: commands
