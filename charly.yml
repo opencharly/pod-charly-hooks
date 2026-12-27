@@ -896,7 +896,7 @@ marketplace:
     marketplace:
         name: charly-plugins
         description: |-
-            Skills, agents and plugins for OpenCharly, for every supported agent harness — The hive coding tool for you and your agents: runtime commands, schema authoring, contributor internals, and deployable image families.
+            Skills, agents and plugins for OpenCharly, for every supported agent harness: runtime commands, schema authoring, contributor internals, and deployable image families.
         families:
             core:
                 category: commands
